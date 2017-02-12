@@ -1,6 +1,7 @@
 Welcome to the AM-Project wiki!
 
-As of 2/5/2017 We've been able to generate some random graphs while learning how to write the needed code.
-* Understand Graph Theory
-* Generate a suitable node sequence
-* Begin testing path planning
+As of 2/12/2017 We've been able to generate some random graphs while learning how to write the needed code.
+* Write a random generating node and edge sequence
+* Write an algorithm to generate random path from starting node to finish. 
+* Look into visualizations. 
+* Also write a powerpoint. 
